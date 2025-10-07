@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en"></html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="wheat.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Weather Dashboard</h1>
+        <div class="search-bar">
+            <input type="text" id="city" placeholder="Enter city name">
+            <button id="searchBtn">Search</button>
+        </div>
+        <div class="current-weather">
+            <h2>Please enter city...</h2>
+            <div class="maxes">
+            <h2 id="max"></h2>
+            <img id="weatherIcon" 
+             src="https://openweathermap.org/img/wn/10d@2x.png" >
+            </div>
+            <p id="description"></p>
+            <p id="humidity"></p>
+            <p id="wind"></p>
+            <p id="temp"></p>
+        </div>
+        <div class="forecast">
+            <div class="forecast-day1">
+                <p id="day1">Today</p>
+                <img id="weatherIcons" 
+                src="https://openweathermap.org/img/wn/10d@2x.png">
+                <p id="high"></p>
+                <p id="low"></p>
+            </div>
+            <div class="forecast-day2" >
+                <p id="day2">Tommarow</p>
+                <img id="weatherIcones" 
+                src="https://openweathermap.org/img/wn/10d@2x.png">
+                <p id="highs"></p>
+                <p id="lows"></p>
+            </div>
+            <!-- <div class="forecast-day3" >
+                <p id="day3">Wed</p>
+                <img id="weatherIcon" 
+                src="https://openweathermap.org/img/wn/10d@2x.png">
+                <p id="high">H: 12°C</p>
+                <p id="low">L: 13°C</p>
+            </div>
+            <div class="forecast-day4">
+                <p id="day4">Thur</p>
+                <img id="weatherIcon" 
+                src="https://openweathermap.org/img/wn/10d@2x.png">
+                <p id="high">H: 12°C</p>
+                <p id="low">L: 13°C</p>
+            </div> -->
+        </div>
+    </div>
+    <script src="wheat.js"></script>
+</body>
+</html>
